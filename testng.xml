@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+
+    <test verbose="2" preserve-order="true" name="C:/Users/RaghuveerNayak/IdeaProjects/RiskHub">
+    <classes>
+        <class name="com.riskhub.testcases.CreateDataSource_Extension">
+        <methods>
+            <include name="Mandetoryfileds_errormesages_DataSourcename"/>
+            <include name="Duplicate_DataSourcename"/>
+            <include name="CreateDataSource_extension_WONameTableRange_WFirstRow_SpeCellRange"/>
+            <include name="CreateDataSource_extension_WONameTableRange"/>
+            <include name="CreateDataSource_extension_WONameTableRange_WOFR"/>
+            <include name="CreateDataSource_extension_WONameTableRange_WOFR_WSPCR"/>
+        </methods></class>
+
+
+    </classes></test></suite>
